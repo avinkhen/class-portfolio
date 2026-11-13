@@ -18,5 +18,6 @@ function swapTheme() {
         document.documentElement.style.setProperty('--accent-color', '#ea580c');
         document.documentElement.style.setProperty('--secondary-accent', '#c2410c');
     }
-
 }
+
+ScrollReveal().reveal('.site')
