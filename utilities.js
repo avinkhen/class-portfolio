@@ -20,4 +20,27 @@ function swapTheme() {
     }
 }
 
+// Copilot was used to fix buttons needed to be clicked twice to expand/collapse content. 
+
+const pinballExpandButton = document.querySelector('.pinball-expand');
+
+pinballExpandButton.addEventListener('click', () => {
+    const content = document.querySelector('.pinball-expanded-text');
+    const isExpanded = pinballExpandButton.getAttribute('aria-expanded') === 'true';
+
+    pinballExpandButton.setAttribute('aria-expanded', String(!isExpanded));
+    content.style.maxHeight = isExpanded ? '0px' : content.scrollHeight + 'px';
+});
+
+
+const mechMarchExpandButton = document.querySelector('.mech-march-expand');
+
+mechMarchExpandButton.addEventListener('click', () => {
+    const content = document.querySelector('.mech-march-expanded-text');
+    const isExpanded = mechMarchExpandButton.getAttribute('aria-expanded') === 'true';
+
+    mechMarchExpandButton.setAttribute('aria-expanded', String(!isExpanded));
+    content.style.maxHeight = isExpanded ? '0px' : content.scrollHeight + 'px';
+});
+
 ScrollReveal().reveal('.site')
