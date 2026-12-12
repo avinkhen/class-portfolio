@@ -43,4 +43,4 @@ mechMarchExpandButton.addEventListener('click', () => {
     content.style.maxHeight = isExpanded ? '0px' : content.scrollHeight + 'px';
 });
 
-ScrollReveal().reveal('.site')
+//ScrollReveal().reveal('.site')
