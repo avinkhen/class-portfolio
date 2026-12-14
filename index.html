@@ -5,10 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Henry Avink</title>
     <link rel="icon" type="image/jpg" href="Pictures/SiteLogo.jpg"> <!--Makes the icon in the tab the website icon-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="site">
     <header>
-        <a href="#index.html"><img src="Pictures/SiteLogo.jpg" alt="Henry (Me)" width="100"></a>
+        <a href="#index.html"><img src="Pictures/SiteLogo.jpg" class="siteLogo" alt="Henry (Me)" width="175" height="193" title="Me. Click to go home"></a>
+        <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" onclick="swapTheme()">Toggle Theme</button>
         <nav>
             <ul>
                 <li><a href="#about">About</a></li>
@@ -23,19 +28,73 @@
         </section>
         <section id="about">
             <h2>About</h2>
-            <p>I am currently the Head of IT at Echo Valley (a winter fun park). In that role I am the main person modifying the website, one of the main people working with the backend of our POS system, and the person who manages all things related to the Google Workspace (such as custom email domains, sorting inboxes, etc.). In my spare time I enjoy playing games, making games, and making laser shows. I also enjoy doing lighting for theater.</p>
+            <p>I am currently the Head of IT at <a href="https://www.echovalleyfun.com" target="_blank" id="ev">Echo Valley</a> (a winter fun park). In that role I am the main person modifying the website, one of the main people working with the backend of our POS system, and the person who manages all things related to the Google Workspace (such as custom email domains, sorting inboxes, etc.). In my spare time I enjoy playing games, making games, and making laser shows. I also enjoy doing lighting for theater.</p>
         </section>
         <section id="projects">
             <h2>Projects</h2>
             <article>
                 <h3>NES Pinball (1984) Port</h3>
-                <p>A port of the 1984 NES game "Pinball" made for a class project. Click the image below to play.</p>
-                <a title="Play Pinball" href="https://cannonb5.itch.io/mi231-classic-game-project" target="_blank"><img src="/Pictures/pinball.jpg" alt="Pinball (1984)" width="250"></a>
+                <a title="Play Pinball" href="https://cannonb5.itch.io/mi231-classic-game-project" target="_blank"><img src="/Pictures/pinball.jpg" alt="Pinball (1984)" width="560" height="315" class="zoom-image"></a>
+                <p>A port of the 1984 NES game "Pinball" made for a class project. Click the image above to play, and <button type="button" class="pinball-expand" aria-expanded="false" aria-controls="pinball-expanded-text pinball-expanded-list pinball-expanded-images">here</button> to learn more about my role.</p>
+                <p id="pinball-expanded-text" class="pinball-expanded-text">I did a LOT for this project. The easiest way for me to list everything would be to write a list that acts as a key for some images below, so that's what I'll do. These are roughly in the order in which I did them:</p>
+                <ol id="pinball-expanded-list" class="pinball-expanded-text">
+                    <li>Took all assets from online sources and added them to Unity</li>
+                    <li>Remade the actual stage outline as a image I can add colliders to</li>
+                    <li>Created the paddles</li>
+                    <li>Added the other objects into the level</li>
+                    <li>Added functionality to the paddles</li>
+                    <li>Made it so the camera changes positions when the ball is above/below a certain height</li>
+                    <li>Made it so hitting objects with the ball gives the appropriate score</li>
+                    <li>Added flipping cards functionality</li>
+                    <li>Added top targets that when all are hit, gives bonus points</li>
+                    <li>Added bottom targets that when all are hit, gives bonus points</li>
+                    <li>Made it so the ball gets launched out when landing in the top hole</li>
+                    <li>Added score to bumpers</li>
+                    <li>Added animations to the circle bumpers</li>
+                    <li>Replaced all objects with their propper assets</li>
+                    <li>Added chicks that come from breaking all of the eggs</li>
+                    <li>Added slots</li>
+                    <li>Added functionality to the seals</li>
+                </ol>
+                <div id="pinball-expanded-images" class="pinball-expanded-text expanded-images">
+                    <img src="Pictures/pinball_marked_1.jpg" alt="Pinball playfield with notes marking game objects and their functions" width="560" height="315" class="expanded-image">
+                    <img src="Pictures/pinball_marked_2.jpg" alt="Pinball playfield with numbered notes identifying gameplay features" width="1095" height="1069" class="expanded-image">
+                </div>
+                
             </article>
             <article>
-                <h3>Mech March</h3>
-                <p>A very simple auto-scroller game made for another class project. Click the image below to play.</p>
-                <a title="Play Mech March" href="https://henryavink.itch.io/mech-march" target="_blank"><img src="/Pictures/mechmarch.jpg" alt="Mech March" width="250"></a>
+                <h3>Mech March</h3>                
+                <a title="Play Mech March" href="https://henryavink.itch.io/mech-march" target="_blank"><img src="/Pictures/mechmarch.jpg" alt="Mech March" width="560" height="315" class="zoom-image-2"></a>
+                <p>A very simple auto-scroller game made for another class project. Click the image above to play, and <button type="button" class="mech-march-expand" aria-expanded="false" aria-controls="mech-march-expanded-text mech-march-expanded-list mech-march-expanded-images">here</button> to learn more about my role.</p>
+                <p id="mech-march-expanded-text" class="mech-march-expanded-text">I did a LOT for this project. The easiest way for me to list everything would be to write a list that acts as a key for an image below, so that's what I'll do. These are roughly in the order in which I did them:</p>
+                <ol id="mech-march-expanded-list" class="mech-march-expanded-text">
+                    <li>Added all sprites</li>
+                    <li>Created the scrolling background</li>
+                    <li>Added animations to the blue mech (player mech)</li>
+                    <li>Can now shoot lasers that will destroy themselves when off screen</li>
+                    <li>Enemies now drop scrap</li>
+                    <li>Enemies attack back</li>
+                    <li>Added a health bar to the player mech</li>
+                    <li>Fixed bugs related to the missile barrage</li>
+                    <li>Made it so scrap will scroll when the player is moving and will stop when the player stops</li>
+                    <li>Made it so you can deal damage to enemies by clicking on them</li>
+                    <li>Made a boss fight</li>
+                    <li>Player will steal health from the boss</li>
+                    <li>The boss now uses a special attack sometimes instead of regular attacks</li>
+                    <li>Added a health bar to the boss</li>
+                    <li>Game now resets when the player dies</li>
+                </ol>
+                <div id="mech-march-expanded-images" class="mech-march-expanded-text expanded-images">
+                    <img src="Pictures/mechmarch_marked_1.jpg" alt="Mech March gameplay showing the scrap counter, player health, mountain background, and player mech marked with notes" width="560" height="317" class="expanded-image">
+                    <img src="Pictures/mechmarch_marked_2.jpg" alt="Mech March gameplay showing health bars, player mech, enemy, scrap, and mountain background marked with notes" width="560" height="314" class="expanded-image">
+                </div>
+
+            </article>
+            <article>
+                <h3>Lasers</h3>
+                <iframe class="video" width="560" height="315" src="https://www.youtube-nocookie.com/embed/qql_d40RdRo?si=W8gnFfNMP0vvhHQH" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>A quick demo video of a laser show I created (Flashing Lights Warning)</p>
+                
             </article>
         </section>
         <section id="contact">
@@ -47,7 +106,9 @@
         </section>
     </main>
     <footer>
-        <p>Copyright &copy; 2026 Henry Avink</p>
+        <p class="copyright">Copyright &copy; 2026 Henry Avink</p>
+        <a href="#" class="scroll-button">Back to Top ↑</a>
     </footer>
+    <script src="utilities.js"></script>
 </body>
 </html>
