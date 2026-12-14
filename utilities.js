@@ -25,11 +25,13 @@ function swapTheme() {
 const pinballExpandButton = document.querySelector('.pinball-expand');
 
 pinballExpandButton.addEventListener('click', () => {
-    const content = document.querySelector('.pinball-expanded-text');
+    const contents = document.querySelectorAll('.pinball-expanded-text');
     const isExpanded = pinballExpandButton.getAttribute('aria-expanded') === 'true';
 
     pinballExpandButton.setAttribute('aria-expanded', String(!isExpanded));
-    content.style.maxHeight = isExpanded ? '0px' : content.scrollHeight + 'px';
+    contents.forEach((content) => {
+        content.style.maxHeight = isExpanded ? '0px' : content.scrollHeight + 'px';
+    });
 });
 
 

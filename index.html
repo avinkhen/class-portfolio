@@ -35,8 +35,31 @@
             <article>
                 <h3>NES Pinball (1984) Port</h3>
                 <a title="Play Pinball" href="https://cannonb5.itch.io/mi231-classic-game-project" target="_blank"><img src="/Pictures/pinball.jpg" alt="Pinball (1984)" width="250" class="zoom-image"></a>
-                <p>A port of the 1984 NES game "Pinball" made for a class project. Click the image above to play, and <button type="button" class="pinball-expand" aria-expanded="false" aria-controls="pinball-expanded-text">here</button> to learn more about my role.</p>
-                <p id="pinball-expanded-text" class="pinball-expanded-text">How am I supposed to add graphics to this</p>
+                <p>A port of the 1984 NES game "Pinball" made for a class project. Click the image above to play, and <button type="button" class="pinball-expand" aria-expanded="false" aria-controls="pinball-expanded-text pinball-expanded-list pinball-expanded-images">here</button> to learn more about my role.</p>
+                <p id="pinball-expanded-text" class="pinball-expanded-text">I did a LOT for this project. The easiest way for me to list everything would be to write a list that acts as a key for an image below, so that's what I'll do. These are roughly in the order in which I did them:</p>
+                <ol id="pinball-expanded-list" class="pinball-expanded-text">
+                    <li>Took all assets from online sources and added them to Unity</li>
+                    <li>Remade the actual stage outline as a image I can add colliders to</li>
+                    <li>Created the paddles</li>
+                    <li>Added the other objects into the level</li>
+                    <li>Added functionality to the paddles</li>
+                    <li>Made it so the camera changes positions when the ball is above/below a certain height</li>
+                    <li>Made it so hitting objects with the ball gives the appropriate score</li>
+                    <li>Added flipping cards functionality</li>
+                    <li>Added top targets that when all are hit, gives bonus points</li>
+                    <li>Added bottom targets that when all are hit, gives bonus points</li>
+                    <li>Made it so the ball gets launched out when landing in the top hole</li>
+                    <li>Added score to bumpers</li>
+                    <li>Added animations to the circle bumpers</li>
+                    <li>Replaced all objects with their propper assets</li>
+                    <li>Added chicks that come from breaking all of the eggs</li>
+                    <li>Added slots</li>
+                    <li>Added functionality to the seals</li>
+                </ol>
+                <div id="pinball-expanded-images" class="pinball-expanded-text pinball-expanded-images">
+                    <img src="Pictures/pinball_marked_1.jpg" alt="Pinball playfield with notes marking game objects and their functions" class="pinball-expanded-image">
+                    <img src="Pictures/pinball_marked_2.jpg" alt="Pinball playfield with numbered notes identifying gameplay features" class="pinball-expanded-image">
+                </div>
                 
             </article>
             <article>
@@ -65,7 +88,6 @@
         <p class="copyright">Copyright &copy; 2026 Henry Avink</p>
         <a href="#" class="scroll-button">Back to Top ↑</a>
     </footer>
-<!--   <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="utilities.js"></script> !-->
+    <script src="utilities.js"></script>
 </body>
 </html>
