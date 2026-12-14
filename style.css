@@ -292,14 +292,14 @@ iframe{
     margin-top: 10px;
 }
 
-.pinball-expanded-images{
+.expanded-images{
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
 }
 
-.pinball-expanded-image{
+.expanded-image{
     display: block;
     width: 100%;
     max-width: 560px;

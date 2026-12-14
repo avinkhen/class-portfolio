@@ -38,11 +38,13 @@ pinballExpandButton.addEventListener('click', () => {
 const mechMarchExpandButton = document.querySelector('.mech-march-expand');
 
 mechMarchExpandButton.addEventListener('click', () => {
-    const content = document.querySelector('.mech-march-expanded-text');
+    const contents = document.querySelectorAll('.mech-march-expanded-text');
     const isExpanded = mechMarchExpandButton.getAttribute('aria-expanded') === 'true';
 
     mechMarchExpandButton.setAttribute('aria-expanded', String(!isExpanded));
-    content.style.maxHeight = isExpanded ? '0px' : content.scrollHeight + 'px';
+    contents.forEach((content) => {
+        content.style.maxHeight = isExpanded ? '0px' : content.scrollHeight + 'px';
+    });
 });
 
 //ScrollReveal().reveal('.site')
